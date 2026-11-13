@@ -23,6 +23,7 @@
       - debootstrap
       - parted
       - kpartx
+      - ovmf
 
 - name: download osinfo database
   ansible.builtin.get_url:
